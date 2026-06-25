@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Honey Sharma 👋
 
-<!--
-**Honey1980/Honey1980** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech student specializing in Artificial Intelligence & Machine Learning  
+💻 Learning Python, Data Structures & Algorithms, Machine Learning, and Software Development  
+🚀 Building projects to improve my skills and prepare for internships
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- C / C++
+- HTML, CSS, JavaScript
+- Git & GitHub
+- Basics of Machine Learning and Data Analysis
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- Data Structures & Algorithms
+- Python projects
+- Machine Learning
+- Web development
+
+## Goals
+- Build strong real-world projects
+- Get an internship in AI/ML or software development
+- Improve problem-solving and coding skills
+
+## Projects
+I’ll be adding my Python, AI/ML, and college projects here soon.
+
+📫 Connect with me through GitHub!
